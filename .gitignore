@@ -6,6 +6,11 @@ __pycache__/
 # C extensions
 *.so
 
+.idea/
+.DS_Store
+audio_dir/
+audio_dir_tmp/
+
 # Distribution / packaging
 .Python
 build/
